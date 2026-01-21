@@ -1,0 +1,29 @@
+Starting conversion...
+Imported 1 objects
+Max dimension: 258.000 mm
+Template loaded
+Automatic scale failed: 'TechDraw.DrawProjGroup' object has no attribute 'calculateAutomaticScale'
+Manual view positions applied
+Could not set view display options: 'TechDraw.DrawProjGroupItem' object has no attribute 'ShowHiddenLines'
+Projection group with Front/Top/Right/Isometric created
+Could not add view labels: 'TechDraw.DrawProjGroup' object has no attribute 'getProjObj'
+Could not add measurement annotations: 'TechDraw.DrawProjGroup' object has no attribute 'getProjObj'
+Document recomputed
+GUI_REQUIRED
+ERROR: PDF export requires GUI module in FreeCAD 1.0
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Max dimension: 258.000 mm
+Template loaded
+Automatic scale failed: 'TechDraw.DrawProjGroup' object has no attribute 'calculateAutomaticScale'
+Manual view positions applied
+Could not set view display options: 'TechDraw.DrawProjGroupItem' object has no attribute 'ShowHiddenLines'
+Projection group with Front/Top/Right/Isometric created
+Could not add view labels: 'TechDraw.DrawProjGroup' object has no attribute 'getProjObj'
+Could not add measurement annotations: 'TechDraw.DrawProjGroup' object has no attribute 'getProjObj'
+Document recomputed
+TechDrawGui imported successfully
+SUCCESS: Exported via TechDrawGui.exportPageAsPdf
+SUCCESS: PDF created (75861 bytes)
+Conversion complete

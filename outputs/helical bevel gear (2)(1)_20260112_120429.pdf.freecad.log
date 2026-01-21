@@ -1,0 +1,14 @@
+============================================================
+FreeCAD STEP to PDF Converter
+============================================================
+FreeCAD 1.0.2 (39319 (Git))
+Importing STEP file...
+ERROR: 'charmap' codec can't encode character '\u2713' in position 7: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmpcnnslqa4.py", line 70, in <module>
+    print(f"[{_elapsed():.1f}s] ✓ Imported {len(doc.Objects)} object(s)")
+  File "C:\Program Files\FreeCAD 1.0\bin\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 7: character maps to <undefined>
+

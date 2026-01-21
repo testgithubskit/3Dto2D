@@ -1,0 +1,35 @@
+Starting conversion...
+Imported 1 objects
+Max dimension: 258.000 mm
+Template loaded
+View scale: 0.487
+Creating Front View...
+Creating Top View...
+Creating Right View...
+Creating Isometric View...
+Could not set view display options: 'TechDraw.DrawViewPart' object has no attribute 'ShowHiddenLines'
+Four standard views created (Front/Top/Right/Isometric)
+Could not add view labels: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+Could not add measurement annotations: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+Document recomputed
+GUI_REQUIRED
+ERROR: PDF export requires GUI module in FreeCAD 1.0
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Max dimension: 258.000 mm
+Template loaded
+View scale: 0.487
+Creating Front View...
+Creating Top View...
+Creating Right View...
+Creating Isometric View...
+Could not set view display options: 'TechDraw.DrawViewPart' object has no attribute 'ShowHiddenLines'
+Four standard views created (Front/Top/Right/Isometric)
+Could not add view labels: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+Could not add measurement annotations: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+Document recomputed
+TechDrawGui imported successfully
+SUCCESS: Exported via TechDrawGui.exportPageAsPdf
+SUCCESS: PDF created (22304 bytes)
+Conversion complete

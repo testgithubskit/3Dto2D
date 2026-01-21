@@ -1,0 +1,25 @@
+Starting conversion...
+Imported 1 objects
+Scale: 0.775
+Template loaded
+Creating Front View...
+ERROR: 'TechDraw.DrawViewPart' object has no attribute 'ArcCenterMarks'
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmpbcewavse.py", line 91, in <module>
+    front.ArcCenterMarks = True
+    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TechDraw.DrawViewPart' object has no attribute 'ArcCenterMarks'
+
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Scale: 0.775
+Template loaded
+Creating Front View...
+ERROR: 'TechDraw.DrawViewPart' object has no attribute 'ArcCenterMarks'
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmpbcewavse.py", line 91, in <module>
+    front.ArcCenterMarks = True
+    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TechDraw.DrawViewPart' object has no attribute 'ArcCenterMarks'
+

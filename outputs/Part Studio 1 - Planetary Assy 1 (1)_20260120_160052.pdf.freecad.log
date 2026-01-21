@@ -1,0 +1,166 @@
+======================================================================
+STEP TO PDF CONVERSION - DETAILED DIAGNOSTICS
+======================================================================
+Importing STEP file: uploads/4b00db45-3529-48d8-bb5f-5e2e9513fce3.step
+Total objects imported: 1
+  Object 0: Planetary Assy 1 (Type: Part::Feature)
+Selected object for drawing: Planetary Assy 1 (Part::Feature)
+
+Shape Analysis:
+  BoundBox Center: (-12.00, -2.75, 20.78)
+  Dimensions: X=64.00, Y=39.50, Z=33.69
+  Volume: 16929.76
+  Surface Area: 5994.82
+  Number of Faces: 263
+  Number of Edges: 766
+  Number of Vertexes: 509
+  Max dimension: 64.00
+  Min dimension: 33.69
+
+Scale Calculation:
+  Target view size: 77.14 mm
+  Calculated scale: 1.205357
+  Scaled object size: 77.14 mm
+
+Creating TechDraw page...
+FreeCAD Resource Dir: C:\Program Files\FreeCAD 1.0\data\
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+
+View positions: {'Front': (105, 100), 'Top': (105, 195), 'Right': (315, 100), 'Iso': (315, 195)}
+
+Creating FRONT VIEW...
+  Position: (105.0 mm, 100.0 mm)
+  Scale: 1.2053571428571428
+  Direction: Vector (0.0, -1.0, 0.0)
+  SUCCESS
+
+Creating TOP VIEW...
+  Position: (105.0 mm, 195.0 mm)
+  Scale: 1.2053571428571428
+  Direction: Vector (0.0, 0.0, -1.0)
+  SUCCESS
+
+Creating RIGHT SIDE VIEW...
+  Position: (315.0 mm, 100.0 mm)
+  Scale: 1.2053571428571428
+  Direction: Vector (1.0, 0.0, 0.0)
+  SUCCESS
+
+Creating ISOMETRIC VIEW...
+  Position: (315.0 mm, 195.0 mm)
+  Scale: 0.9642857142857143
+  Direction: Vector (1.0, 1.0, 1.0)
+  SUCCESS
+
+Total views created: 4
+Views: Front, Top, Right, Iso
+
+Adding view labels...
+  Front label added
+  Top label added
+  Right label added
+  Iso label added
+
+Recomputing document...
+  Recompute 1/5
+  Recompute 2/5
+  Recompute 3/5
+  Recompute 4/5
+  Recompute 5/5
+
+Checking view rendering:
+  Front: ViewObject exists
+  Top: ViewObject exists
+  Right: ViewObject exists
+  Iso: ViewObject exists
+
+ERROR: GUI module required for PDF export
+GUI_REQUIRED
+GUI module loaded
+======================================================================
+STEP TO PDF CONVERSION - DETAILED DIAGNOSTICS
+======================================================================
+Importing STEP file: uploads/4b00db45-3529-48d8-bb5f-5e2e9513fce3.step
+Total objects imported: 1
+  Object 0: Planetary Assy 1 (Type: Part::Feature)
+Selected object for drawing: Planetary Assy 1 (Part::Feature)
+
+Shape Analysis:
+  BoundBox Center: (-12.00, -2.75, 20.78)
+  Dimensions: X=31.91, Y=39.50, Z=32.00
+  Volume: 16929.76
+  Surface Area: 5994.82
+  Number of Faces: 263
+  Number of Edges: 766
+  Number of Vertexes: 509
+  Max dimension: 39.50
+  Min dimension: 31.91
+
+Scale Calculation:
+  Target view size: 77.14 mm
+  Calculated scale: 1.952984
+  Scaled object size: 77.14 mm
+
+Creating TechDraw page...
+FreeCAD Resource Dir: C:\Program Files\FreeCAD 1.0\data\
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+
+View positions: {'Front': (105, 100), 'Top': (105, 195), 'Right': (315, 100), 'Iso': (315, 195)}
+
+Creating FRONT VIEW...
+  Position: (105.0 mm, 100.0 mm)
+  Scale: 1.9529837251356237
+  Direction: Vector (0.0, -1.0, 0.0)
+  SUCCESS
+
+Creating TOP VIEW...
+  Position: (105.0 mm, 195.0 mm)
+  Scale: 1.9529837251356237
+  Direction: Vector (0.0, 0.0, -1.0)
+  SUCCESS
+
+Creating RIGHT SIDE VIEW...
+  Position: (315.0 mm, 100.0 mm)
+  Scale: 1.9529837251356237
+  Direction: Vector (1.0, 0.0, 0.0)
+  SUCCESS
+
+Creating ISOMETRIC VIEW...
+  Position: (315.0 mm, 195.0 mm)
+  Scale: 1.562386980108499
+  Direction: Vector (1.0, 1.0, 1.0)
+  SUCCESS
+
+Total views created: 4
+Views: Front, Top, Right, Iso
+
+Adding view labels...
+  Front label added
+  Top label added
+  Right label added
+  Iso label added
+
+Recomputing document...
+  Recompute 1/5
+  Recompute 2/5
+  Recompute 3/5
+  Recompute 4/5
+  Recompute 5/5
+
+Checking view rendering:
+  Front: ViewObject exists
+  Top: ViewObject exists
+  Right: ViewObject exists
+  Iso: ViewObject exists
+
+Exporting to PDF...
+TechDrawGui module imported
+Attempting: TechDrawGui.exportPageAsPdf...
+SUCCESS via exportPageAsPdf (13,155 bytes)
+
+======================================================================
+SUCCESS: PDF created
+  File: outputs/Part Studio 1 - Planetary Assy 1 (1)_20260120_160052.pdf
+  Size: 13,155 bytes
+  Time: 5.4 seconds
+======================================================================

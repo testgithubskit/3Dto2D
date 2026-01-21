@@ -1,0 +1,18 @@
+Starting conversion...
+Imported 1 objects
+Scale: 0.775
+Template loaded
+Views created
+Document recomputed
+TechDraw.exportPageAsPdf failed: module 'TechDraw' has no attribute 'exportPageAsPdf'
+page.exportPdf failed: 'TechDraw.DrawPage' object has no attribute 'exportPdf'
+GUI_REQUIRED
+ERROR: All export methods failed
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Scale: 0.775
+Template loaded
+Views created
+Document recomputed
+TechDraw.exportPageAsPdf failed: module 'TechDraw' has no attribute 'exportPageAsPdf'

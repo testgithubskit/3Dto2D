@@ -1,0 +1,90 @@
+======================================================================
+STEP TO PDF CONVERSION - v3.1
+======================================================================
+Importing STEP file: uploads/3683f64a-e84a-47ae-935e-2bcaab36834a.STEP
+Total objects imported: 1
+Selected object: M8 Screw rod brass nut (Part::Feature)
+
+Shape Analysis:
+  Dimensions: X=24.96, Y=15.00, Z=25.00
+  Faces: 127, Edges: 345, Vertices: 222
+  Is Valid: True
+  Shape Type: Solid
+Scale: 3.2000 (80.00mm on page)
+
+Creating TechDraw page...
+
+Creating views...
+======================================================================
+
+Creating Front view...
+  Created Front at (116, 75)
+
+Creating Top view...
+  Created Top at (116, 205)
+
+Creating Right view...
+  Created Right at (316, 75)
+
+Creating Iso view...
+  Created Iso at (316, 205)
+
+Created 4 views successfully
+
+Adding labels...
+  Error adding label for Front: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+  Error adding label for Top: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+  Error adding label for Right: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+  Error adding label for Iso: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+
+======================================================================
+FORCING EDGE CALCULATION
+======================================================================
+
+Stage 1: Initial recompute...
+  Pass 1/5
+  Pass 2/5
+  Pass 3/5
+  Pass 4/5
+  Pass 5/5
+
+Stage 2: Individual view recomputation...
+  Recomputing Front...
+  Recomputing Top...
+  Recomputing Right...
+  Recomputing Iso...
+
+Stage 3: GUI refresh...
+
+Stage 4: Final recomputation...
+  Pass 1/10
+  Pass 2/10
+  Pass 3/10
+  Pass 4/10
+  Pass 5/10
+  Pass 6/10
+  Pass 7/10
+  Pass 8/10
+  Pass 9/10
+  Pass 10/10
+
+Edge calculation complete
+
+======================================================================
+EXPORTING TO PDF
+======================================================================
+TechDrawGui imported
+Waiting for final rendering...
+Attempting TechDrawGui.exportPageAsPdf()...
+✓ PDF exported successfully: 25,562 bytes
+
+======================================================================
+CONVERSION COMPLETE
+======================================================================
+  File: outputs/M8 Screw rod brass nut (1)_20260120_163345.pdf
+  Size: 25,562 bytes
+  Time: 32.0s
+  Views: 4
+======================================================================
+
+Cleaning up...

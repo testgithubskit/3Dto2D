@@ -1,0 +1,55 @@
+Starting conversion...
+Imported 1 objects
+Scale: 0.775
+Template loaded
+Creating Front View...
+Front view at X=100, Y=100
+Creating Top View...
+Top view at X=100, Y=220
+Creating Right Side View...
+Right view at X=260, Y=100
+Creating Isometric View...
+Isometric view at X=260, Y=220
+All views created in 2x2 grid layout
+Views layout complete - dimensions can be added manually if needed
+Front view label added
+Top view label added
+Right view label added
+Isometric view label added
+Views layout complete - dimensions can be added manually if needed
+Document recomputed
+Front view label added
+Top view label added
+Right view label added
+Isometric view label added
+GUI_REQUIRED
+ERROR: PDF export requires GUI module in FreeCAD 1.0
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Scale: 0.775
+Template loaded
+Creating Front View...
+Front view at X=100, Y=100
+Creating Top View...
+Top view at X=100, Y=220
+Creating Right Side View...
+Right view at X=260, Y=100
+Creating Isometric View...
+Isometric view at X=260, Y=220
+All views created in 2x2 grid layout
+Views layout complete - dimensions can be added manually if needed
+Front view label added
+Top view label added
+Right view label added
+Isometric view label added
+Views layout complete - dimensions can be added manually if needed
+Document recomputed
+Front view label added
+Top view label added
+Right view label added
+Isometric view label added
+TechDrawGui imported successfully
+SUCCESS: Exported via TechDrawGui.exportPageAsPdf
+SUCCESS: PDF created (30210 bytes)
+Conversion complete

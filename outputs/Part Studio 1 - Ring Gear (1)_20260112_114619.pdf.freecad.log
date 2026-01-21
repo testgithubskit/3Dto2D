@@ -1,0 +1,13 @@
+============================================================
+FreeCAD STEP to PDF Converter
+============================================================
+FreeCAD version: 1.0.2 (39319 (Git))
+Importing STEP file...
+[OK] Imported 1 object(s)
+Object dimensions: 187.20 mm, Scale: 1.000
+Creating TechDraw page...
+Recomputing document...
+[OK] Recompute complete
+Exporting to PDF...
+GUI_REQUIRED
+ERROR: No supported TechDraw PDF export method found in this FreeCAD installation

@@ -1,0 +1,15 @@
+======================================================================
+STEP TO PDF CONVERSION - ALTERNATIVE METHOD v3.0
+Using DrawViewSymbol with SVG export for guaranteed edge rendering
+======================================================================
+Importing STEP file: uploads/51db3e93-3177-4814-a26c-a1ee3bb36159.step
+
+======================================================================
+FATAL ERROR: name 'Gui' is not defined
+======================================================================
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmp67gyye_5.py", line 33, in <module>
+    Gui.ActiveDocument = FreeCADGui.getDocument("StepDoc")
+    ^^^
+NameError: name 'Gui' is not defined
+

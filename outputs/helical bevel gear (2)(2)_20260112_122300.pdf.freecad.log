@@ -1,0 +1,19 @@
+Starting conversion...
+Imported 1 objects
+Scale: 0.775
+Template loaded
+Views created
+Document recomputed
+GUI_REQUIRED
+ERROR: PDF export requires GUI module in FreeCAD 1.0
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Scale: 0.775
+Template loaded
+Views created
+Document recomputed
+TechDrawGui imported successfully
+SUCCESS: Exported via TechDrawGui.exportPageAsPdf
+SUCCESS: PDF created (29513 bytes)
+Conversion complete

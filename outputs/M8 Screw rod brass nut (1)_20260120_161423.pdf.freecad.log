@@ -1,0 +1,212 @@
+======================================================================
+STEP TO PDF CONVERSION - ENHANCED EDGE RENDERING v2.0
+======================================================================
+Importing STEP file: uploads/3487e614-98cc-4d6e-9261-d7588f37a9bf.STEP
+Total objects imported: 1
+Selected source object: M8 Screw rod brass nut (Part::Feature)
+
+Original Shape Analysis:
+  Dimensions: X=25.00, Y=15.25, Z=25.00
+  Faces: 127, Edges: 345, Vertices: 222
+  Is Valid: True
+  Shape Type: Solid
+  Volume: 2086.66
+
+Creating cleaned geometry copy for better edge detection...
+  Tessellating shape with optimized parameters...
+  Cleaned shape created successfully
+
+Scale calculation: 3.6000 (90.00mm on page)
+
+Creating TechDraw page...
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+View grid positions calculated
+
+======================================================================
+CREATING TECHNICAL DRAWING VIEWS
+======================================================================
+
+Creating Front view...
+  Front: Position=(116.0, 75.0), Scale=3.600
+
+Creating Top view...
+  Top: Position=(116.0, 205.0), Scale=3.600
+
+Creating Right view...
+  Right: Position=(316.0, 75.0), Scale=3.600
+
+Creating Isometric view...
+  Isometric: Position=(316.0, 205.0), Scale=2.700
+
+Successfully created 4 views: Front, Top, Right, Iso
+
+Adding view labels...
+  Label for Front failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Top failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Right failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Iso failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+
+======================================================================
+COMPUTING EDGES (this may take time for complex geometry)...
+======================================================================
+
+Initial edge calculation...
+  Recompute 1/12 (Initial edge calculation)
+  Recompute 2/12 (Initial edge calculation)
+  Recompute 3/12 (Initial edge calculation)
+
+Detailed edge refinement...
+  Recompute 4/12 (Detailed edge refinement)
+  Recompute 5/12 (Detailed edge refinement)
+  Recompute 6/12 (Detailed edge refinement)
+  Recompute 7/12 (Detailed edge refinement)
+  Recompute 8/12 (Detailed edge refinement)
+
+Final edge optimization...
+  Recompute 9/12 (Final edge optimization)
+  Recompute 10/12 (Final edge optimization)
+  Recompute 11/12 (Final edge optimization)
+  Recompute 12/12 (Final edge optimization)
+
+Recomputing individual views...
+  Recomputed Front
+  Recomputed Top
+  Recomputed Right
+  Recomputed Iso
+
+Final document recompute...
+
+======================================================================
+EDGE GENERATION STATUS:
+======================================================================
+  Front: Source has 345 edges
+  Top: Source has 345 edges
+  Right: Source has 345 edges
+  Iso: Source has 345 edges
+
+======================================================================
+ERROR: GUI module required for PDF export
+======================================================================
+GUI_REQUIRED
+GUI module loaded
+======================================================================
+STEP TO PDF CONVERSION - ENHANCED EDGE RENDERING v2.0
+======================================================================
+Importing STEP file: uploads/3487e614-98cc-4d6e-9261-d7588f37a9bf.STEP
+Total objects imported: 1
+Selected source object: M8 Screw rod brass nut (Part::Feature)
+
+Original Shape Analysis:
+  Dimensions: X=24.96, Y=15.00, Z=25.00
+  Faces: 127, Edges: 345, Vertices: 222
+  Is Valid: True
+  Shape Type: Solid
+  Volume: 2086.66
+
+Creating cleaned geometry copy for better edge detection...
+  Tessellating shape with optimized parameters...
+  Cleaned shape created successfully
+
+Scale calculation: 3.6000 (90.00mm on page)
+
+Creating TechDraw page...
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+View grid positions calculated
+
+======================================================================
+CREATING TECHNICAL DRAWING VIEWS
+======================================================================
+
+Creating Front view...
+  Front: Position=(116.0, 75.0), Scale=3.600
+
+Creating Top view...
+  Top: Position=(116.0, 205.0), Scale=3.600
+
+Creating Right view...
+  Right: Position=(316.0, 75.0), Scale=3.600
+
+Creating Isometric view...
+  Isometric: Position=(316.0, 205.0), Scale=2.700
+
+Successfully created 4 views: Front, Top, Right, Iso
+
+Adding view labels...
+  Label for Front failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Top failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Right failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Iso failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+
+======================================================================
+COMPUTING EDGES (this may take time for complex geometry)...
+======================================================================
+
+Initial edge calculation...
+  Recompute 1/12 (Initial edge calculation)
+  Recompute 2/12 (Initial edge calculation)
+  Recompute 3/12 (Initial edge calculation)
+
+Detailed edge refinement...
+  Recompute 4/12 (Detailed edge refinement)
+  Recompute 5/12 (Detailed edge refinement)
+  Recompute 6/12 (Detailed edge refinement)
+  Recompute 7/12 (Detailed edge refinement)
+  Recompute 8/12 (Detailed edge refinement)
+
+Final edge optimization...
+  Recompute 9/12 (Final edge optimization)
+  Recompute 10/12 (Final edge optimization)
+  Recompute 11/12 (Final edge optimization)
+  Recompute 12/12 (Final edge optimization)
+
+Recomputing individual views...
+  Recomputed Front
+  Recomputed Top
+  Recomputed Right
+  Recomputed Iso
+
+Final document recompute...
+
+======================================================================
+EDGE GENERATION STATUS:
+======================================================================
+  Front: Source has 345 edges
+  Top: Source has 345 edges
+  Right: Source has 345 edges
+  Iso: Source has 345 edges
+
+======================================================================
+EXPORTING TO PDF...
+======================================================================
+TechDrawGui module imported successfully
+Waiting for final render calculations...
+Attempting PDF export via TechDrawGui.exportPageAsPdf()...
+✓ SUCCESS: PDF exported (5,445 bytes)
+
+======================================================================
+CONVERSION COMPLETE
+======================================================================
+  Output File: outputs/M8 Screw rod brass nut (1)_20260120_161423.pdf
+  File Size: 5,445 bytes
+  Processing Time: 21.8s
+  Views Created: 4
+  Views: Front, Top, Right, Iso
+======================================================================
+
+⚠ WARNING: PDF size is very small (< 20KB)
+This may indicate incomplete edge rendering.
+
+Possible causes:
+  1. Very complex geometry that exceeds FreeCAD's HLR capabilities
+  2. Invalid or corrupt geometry in the STEP file
+  3. Geometry with too many faces/edges ({len(shape.Faces)} faces, {len(shape.Edges)} edges)
+
+Recommended solutions:
+  1. Simplify the model in your CAD software before export
+  2. Try exporting as AP203 or AP214 STEP format
+  3. Reduce the number of small features or filleted edges
+  4. Open the STEP file directly in FreeCAD GUI to verify it displays correctly
+  5. If the part has many small details, try creating simpler configuration
+
+Closing FreeCAD document...
+Conversion script completed successfully

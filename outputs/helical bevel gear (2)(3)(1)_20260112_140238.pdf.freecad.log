@@ -1,0 +1,23 @@
+Starting conversion...
+Imported 1 objects
+Max dimension: 258.000 mm
+Template loaded
+ERROR: 'TechDraw.DrawProjGroup' object has no attribute 'SpacingX'
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmp1pjy_ytw.py", line 83, in <module>
+    group.SpacingX = 35
+    ^^^^^^^^^^^^^^
+AttributeError: 'TechDraw.DrawProjGroup' object has no attribute 'SpacingX'
+
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Max dimension: 258.000 mm
+Template loaded
+ERROR: 'TechDraw.DrawProjGroup' object has no attribute 'SpacingX'
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmp1pjy_ytw.py", line 83, in <module>
+    group.SpacingX = 35
+    ^^^^^^^^^^^^^^
+AttributeError: 'TechDraw.DrawProjGroup' object has no attribute 'SpacingX'
+

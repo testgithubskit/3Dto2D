@@ -1,0 +1,25 @@
+Starting conversion...
+Imported 1 objects
+Object dimensions - X: 258.00, Y: 170.04, Z: 170.04 mm
+Page dimensions: 431.8 x 279.4 mm
+Calculated initial scale: 0.3032248062015502
+ERROR: 'TechDraw.DrawViewPart' object has no attribute 'ShowHiddenLines'
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmpukf8xdm8.py", line 105, in <module>
+    front.ShowHiddenLines = True
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TechDraw.DrawViewPart' object has no attribute 'ShowHiddenLines'
+
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Object dimensions - X: 258.00, Y: 169.95, Z: 169.95 mm
+Page dimensions: 431.8 x 279.4 mm
+Calculated initial scale: 0.3032248062015504
+ERROR: 'TechDraw.DrawViewPart' object has no attribute 'ShowHiddenLines'
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmpukf8xdm8.py", line 105, in <module>
+    front.ShowHiddenLines = True
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TechDraw.DrawViewPart' object has no attribute 'ShowHiddenLines'
+

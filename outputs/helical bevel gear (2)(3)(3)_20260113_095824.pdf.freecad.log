@@ -1,0 +1,19 @@
+Starting conversion...
+Imported 1 objects
+Max dimension: 258.000 mm
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+Page size: 431.8 x 279.4 mm
+Calculated scale: 0.3044
+View positions - Left: 114.2, Right: 317.6, Top: 203.29999999999998, Bottom: 76.1
+Creating Front View...
+Creating Top View...
+Creating Right Side View...
+Creating Isometric View...
+All views created
+ERROR: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Traceback (most recent call last):
+  File "C:\Users/sushm/AppData/Local/Temp\tmpgyzuj8di.py", line 150, in <module>
+    label_front.Y = front_view.Y + view_height/2 + label_offset
+                    ~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+ArithmeticError: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+

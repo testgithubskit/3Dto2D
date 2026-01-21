@@ -1,0 +1,27 @@
+Starting conversion...
+Imported 1 objects
+Object dimensions - X: 258.00, Y: 170.04, Z: 170.04 mm
+Page dimensions: 431.8 x 279.4 mm
+Calculated initial scale: 0.3032248062015502
+Views created with manual positioning
+First recompute completed
+Could not add view labels: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+Could not add dimensions: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+Document recomputed
+GUI_REQUIRED
+ERROR: PDF export requires GUI module
+GUI module loaded
+Starting conversion...
+Imported 1 objects
+Object dimensions - X: 258.00, Y: 169.95, Z: 169.95 mm
+Page dimensions: 431.8 x 279.4 mm
+Calculated initial scale: 0.3032248062015504
+Views created with manual positioning
+First recompute completed
+Could not add view labels: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+Could not add dimensions: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator -(): Unit mismatch in minus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator -(): Unit mismatch in minus operation', 'btranslatable': False, 'breported': False}
+Document recomputed
+TechDrawGui imported successfully
+SUCCESS: Exported via TechDrawGui.exportPageAsPdf
+SUCCESS: PDF created (20867 bytes)
+Conversion complete

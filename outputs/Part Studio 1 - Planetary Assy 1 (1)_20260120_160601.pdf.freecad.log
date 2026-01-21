@@ -1,0 +1,109 @@
+======================================================================
+STEP TO PDF CONVERSION - ENHANCED EDGE RENDERING
+======================================================================
+Importing STEP file: uploads/fa98e47c-fe42-4bb2-b8d0-d71f8e97acc8.step
+Total objects imported: 1
+Selected object: Planetary Assy 1 (Part::Feature)
+Shape: X=64.00, Y=39.50, Z=33.69
+Faces: 263, Edges: 766
+Scale: 1.4062 (90.00mm on page)
+Creating TechDraw page...
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+View grid positions calculated
+Creating Front view...
+  Front: Position=(116.0, 75.0), Scale=1.406
+Creating Top view...
+  Top: Position=(116.0, 205.0), Scale=1.406
+Creating Right view...
+  Right: Position=(316.0, 75.0), Scale=1.406
+Creating Isometric view...
+  Isometric: Position=(316.0, 205.0), Scale=1.055
+Created 4 views: Front, Top, Right, Iso
+Label for Front failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Label for Top failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Label for Right failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Label for Iso failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Labels added
+Recomputing document (this may take time for complex shapes)...
+  Recompute 1/7
+  Recompute 2/7
+  Recompute 3/7
+  Recompute 4/7
+  Recompute 5/7
+  Recompute 6/7
+  Recompute 7/7
+
+View edge count:
+  Front: No VisibleEdges property
+  Top: No VisibleEdges property
+  Right: No VisibleEdges property
+  Iso: No VisibleEdges property
+
+ERROR: GUI module required for PDF export
+GUI_REQUIRED
+GUI module loaded
+======================================================================
+STEP TO PDF CONVERSION - ENHANCED EDGE RENDERING
+======================================================================
+Importing STEP file: uploads/fa98e47c-fe42-4bb2-b8d0-d71f8e97acc8.step
+Total objects imported: 1
+Selected object: Planetary Assy 1 (Part::Feature)
+Shape: X=31.91, Y=39.50, Z=32.00
+Faces: 263, Edges: 766
+Scale: 2.2785 (90.00mm on page)
+Creating TechDraw page...
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+View grid positions calculated
+Creating Front view...
+  Front: Position=(116.0, 75.0), Scale=2.278
+Creating Top view...
+  Top: Position=(116.0, 205.0), Scale=2.278
+Creating Right view...
+  Right: Position=(316.0, 75.0), Scale=2.278
+Creating Isometric view...
+  Isometric: Position=(316.0, 205.0), Scale=1.709
+Created 4 views: Front, Top, Right, Iso
+Label for Front failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Label for Top failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Label for Right failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Label for Iso failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+Labels added
+Recomputing document (this may take time for complex shapes)...
+  Recompute 1/7
+  Recompute 2/7
+  Recompute 3/7
+  Recompute 4/7
+  Recompute 5/7
+  Recompute 6/7
+  Recompute 7/7
+
+View edge count:
+  Front: No VisibleEdges property
+  Top: No VisibleEdges property
+  Right: No VisibleEdges property
+  Iso: No VisibleEdges property
+
+Exporting to PDF...
+TechDrawGui imported
+Calling TechDrawGui.exportPageAsPdf...
+SUCCESS: PDF exported (5,445 bytes)
+
+======================================================================
+CONVERSION COMPLETE
+  File: outputs/Part Studio 1 - Planetary Assy 1 (1)_20260120_160601.pdf
+  Size: 5,445 bytes
+  Time: 8.9s
+  Views: 4
+======================================================================
+
+WARNING: PDF size is small (< 20KB)
+This may indicate views without visible geometry.
+If PDF appears blank, the STEP file may have:
+  - Very complex geometry (too many faces/edges)
+  - Invalid/corrupt geometry
+  - Geometry that FreeCAD's HLR algorithm cannot process
+
+Suggestions:
+  1. Simplify the STEP model in your CAD software
+  2. Try exporting as a different STEP format (AP203/AP214)
+  3. Open the STEP file manually in FreeCAD to verify it loads

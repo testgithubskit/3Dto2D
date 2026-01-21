@@ -1,0 +1,212 @@
+======================================================================
+STEP TO PDF CONVERSION - ENHANCED EDGE RENDERING v2.0
+======================================================================
+Importing STEP file: uploads/526df72f-dba1-4936-a98b-f3da8bd97040.STEP
+Total objects imported: 1
+Selected source object: helical bevel gear (Part::Feature)
+
+Original Shape Analysis:
+  Dimensions: X=258.00, Y=170.04, Z=170.04
+  Faces: 118, Edges: 305, Vertices: 194
+  Is Valid: True
+  Shape Type: Solid
+  Volume: 1241302.39
+
+Creating cleaned geometry copy for better edge detection...
+  Tessellating shape with optimized parameters...
+  Cleaned shape created successfully
+
+Scale calculation: 0.3488 (90.00mm on page)
+
+Creating TechDraw page...
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+View grid positions calculated
+
+======================================================================
+CREATING TECHNICAL DRAWING VIEWS
+======================================================================
+
+Creating Front view...
+  Front: Position=(116.0, 75.0), Scale=0.349
+
+Creating Top view...
+  Top: Position=(116.0, 205.0), Scale=0.349
+
+Creating Right view...
+  Right: Position=(316.0, 75.0), Scale=0.349
+
+Creating Isometric view...
+  Isometric: Position=(316.0, 205.0), Scale=0.262
+
+Successfully created 4 views: Front, Top, Right, Iso
+
+Adding view labels...
+  Label for Front failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Top failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Right failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Iso failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+
+======================================================================
+COMPUTING EDGES (this may take time for complex geometry)...
+======================================================================
+
+Initial edge calculation...
+  Recompute 1/12 (Initial edge calculation)
+  Recompute 2/12 (Initial edge calculation)
+  Recompute 3/12 (Initial edge calculation)
+
+Detailed edge refinement...
+  Recompute 4/12 (Detailed edge refinement)
+  Recompute 5/12 (Detailed edge refinement)
+  Recompute 6/12 (Detailed edge refinement)
+  Recompute 7/12 (Detailed edge refinement)
+  Recompute 8/12 (Detailed edge refinement)
+
+Final edge optimization...
+  Recompute 9/12 (Final edge optimization)
+  Recompute 10/12 (Final edge optimization)
+  Recompute 11/12 (Final edge optimization)
+  Recompute 12/12 (Final edge optimization)
+
+Recomputing individual views...
+  Recomputed Front
+  Recomputed Top
+  Recomputed Right
+  Recomputed Iso
+
+Final document recompute...
+
+======================================================================
+EDGE GENERATION STATUS:
+======================================================================
+  Front: Source has 305 edges
+  Top: Source has 305 edges
+  Right: Source has 305 edges
+  Iso: Source has 305 edges
+
+======================================================================
+ERROR: GUI module required for PDF export
+======================================================================
+GUI_REQUIRED
+GUI module loaded
+======================================================================
+STEP TO PDF CONVERSION - ENHANCED EDGE RENDERING v2.0
+======================================================================
+Importing STEP file: uploads/526df72f-dba1-4936-a98b-f3da8bd97040.STEP
+Total objects imported: 1
+Selected source object: helical bevel gear (Part::Feature)
+
+Original Shape Analysis:
+  Dimensions: X=258.00, Y=169.95, Z=169.95
+  Faces: 118, Edges: 305, Vertices: 194
+  Is Valid: True
+  Shape Type: Solid
+  Volume: 1241302.39
+
+Creating cleaned geometry copy for better edge detection...
+  Tessellating shape with optimized parameters...
+  Cleaned shape created successfully
+
+Scale calculation: 0.3488 (90.00mm on page)
+
+Creating TechDraw page...
+Using template: Mod/TechDraw/Templates/ANSIB.svg
+View grid positions calculated
+
+======================================================================
+CREATING TECHNICAL DRAWING VIEWS
+======================================================================
+
+Creating Front view...
+  Front: Position=(116.0, 75.0), Scale=0.349
+
+Creating Top view...
+  Top: Position=(116.0, 205.0), Scale=0.349
+
+Creating Right view...
+  Right: Position=(316.0, 75.0), Scale=0.349
+
+Creating Isometric view...
+  Isometric: Position=(316.0, 205.0), Scale=0.262
+
+Successfully created 4 views: Front, Top, Right, Iso
+
+Adding view labels...
+  Label for Front failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Top failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Right failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+  Label for Iso failed: {'sclassname': 'class Base::UnitsMismatchError', 'sErrMsg': 'Quantity::operator +(): Unit mismatch in plus operation', 'sfile': '', 'iline': 0, 'sfunction': '', 'swhat': 'Quantity::operator +(): Unit mismatch in plus operation', 'btranslatable': False, 'breported': False}
+
+======================================================================
+COMPUTING EDGES (this may take time for complex geometry)...
+======================================================================
+
+Initial edge calculation...
+  Recompute 1/12 (Initial edge calculation)
+  Recompute 2/12 (Initial edge calculation)
+  Recompute 3/12 (Initial edge calculation)
+
+Detailed edge refinement...
+  Recompute 4/12 (Detailed edge refinement)
+  Recompute 5/12 (Detailed edge refinement)
+  Recompute 6/12 (Detailed edge refinement)
+  Recompute 7/12 (Detailed edge refinement)
+  Recompute 8/12 (Detailed edge refinement)
+
+Final edge optimization...
+  Recompute 9/12 (Final edge optimization)
+  Recompute 10/12 (Final edge optimization)
+  Recompute 11/12 (Final edge optimization)
+  Recompute 12/12 (Final edge optimization)
+
+Recomputing individual views...
+  Recomputed Front
+  Recomputed Top
+  Recomputed Right
+  Recomputed Iso
+
+Final document recompute...
+
+======================================================================
+EDGE GENERATION STATUS:
+======================================================================
+  Front: Source has 305 edges
+  Top: Source has 305 edges
+  Right: Source has 305 edges
+  Iso: Source has 305 edges
+
+======================================================================
+EXPORTING TO PDF...
+======================================================================
+TechDrawGui module imported successfully
+Waiting for final render calculations...
+Attempting PDF export via TechDrawGui.exportPageAsPdf()...
+✓ SUCCESS: PDF exported (5,445 bytes)
+
+======================================================================
+CONVERSION COMPLETE
+======================================================================
+  Output File: outputs/helical bevel gear (2)(3)(2)_20260120_161859.pdf
+  File Size: 5,445 bytes
+  Processing Time: 21.2s
+  Views Created: 4
+  Views: Front, Top, Right, Iso
+======================================================================
+
+⚠ WARNING: PDF size is very small (< 20KB)
+This may indicate incomplete edge rendering.
+
+Possible causes:
+  1. Very complex geometry that exceeds FreeCAD's HLR capabilities
+  2. Invalid or corrupt geometry in the STEP file
+  3. Geometry with too many faces/edges ({len(shape.Faces)} faces, {len(shape.Edges)} edges)
+
+Recommended solutions:
+  1. Simplify the model in your CAD software before export
+  2. Try exporting as AP203 or AP214 STEP format
+  3. Reduce the number of small features or filleted edges
+  4. Open the STEP file directly in FreeCAD GUI to verify it displays correctly
+  5. If the part has many small details, try creating simpler configuration
+
+Closing FreeCAD document...
+Conversion script completed successfully
